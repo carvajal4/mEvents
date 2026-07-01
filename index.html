@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mami Events | Creamos momentos inolvidables</title>
+  <meta name="description" content="Mami Events: Organización y decoración de eventos en alta costura.">
+  <link rel="stylesheet" href="style.css">
+  <script src="supabase-config.js"></script>
+</head>
+<body>
+
+  <!-- =========================================================
+       NAVIGATION
+       ========================================================= -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="brand-logo" aria-label="Mami Events Inicio">
+      <span class="mami">Mami</span>
+      <span class="events">ev<span class="flipped-e">e</span>nts</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#esencia">Esencia</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#portal">Galerías</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">☰</button>
+  </nav>
+
+  <!-- =========================================================
+       HERO SECTION
+       ========================================================= -->
+  <header class="hero">
+    <div class="hero-grid">
+      <div class="hero-content reveal">
+        <p class="text-editorial" style="margin-bottom: 1rem;">Alta Costura en Eventos</p>
+        <h1 class="title-xl" style="margin-bottom: 2rem;">Creamos<br>momentos.</h1>
+        <p class="text-body" style="max-width: 400px; margin-bottom: 3rem;">
+          Nos ocupamos de todo para que tú solo disfrutes. Desde un cumpleaños infantil lleno de color hasta una boda elegante.
+        </p>
+        <a href="https://wa.me/13854635880" target="_blank" rel="noopener noreferrer" class="btn-editorial btn-solid">Agendar Asesoría</a>
+      </div>
+      <div class="hero-image-wrapper reveal" style="transition-delay: 0.2s;">
+        <!-- PLACEHOLDER HASTA QUE SUBAS FOTOS REALES -->
+        <img src="assets/hero_events.png" alt="Mami Events Decoración">
+        <div class="floating-badge">¡Magia en<br>tu evento!</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       ESENCIA
+       ========================================================= -->
+  <section id="esencia" class="section">
+    <div class="container about-grid">
+      <div class="about-title reveal">
+        <h2 class="title-lg">Esencia</h2>
+        <p class="text-editorial" style="margin-top: 1rem;">Amigable, cercana y detallista.</p>
+      </div>
+      <div class="about-text reveal" style="transition-delay: 0.2s;">
+        <p class="text-body title-md" style="color: var(--forest); font-family: var(--font-serif); font-weight: 300;">
+          Ser la aliada de confianza para quienes desean eventos llenos de belleza, orden y recuerdos imborrables.
+        </p>
+        <div class="mission-vision">
+          <div class="mv-box">
+            <h3>Misión</h3>
+            <p class="text-body">Convertir cada evento en una experiencia única, cuidando cada detalle desde la decoración hasta la organización.</p>
+          </div>
+          <div class="mv-box">
+            <h3>Valores</h3>
+            <p class="text-body">Creatividad, calidez, organización y memoria. Capaces de adaptarnos a tu personalidad.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SERVICIOS (NEW)
+       ========================================================= -->
+  <section id="servicios" class="section" style="background: rgba(240,236,225,0.5);">
+    <div class="container">
+      <div class="reveal">
+        <p class="text-editorial" style="color: var(--mustard);">Nuestro Arte</p>
+        <h2 class="title-lg">Servicios Exclusivos</h2>
+      </div>
+      <div class="services-grid reveal" style="transition-delay: 0.2s;">
+        <div class="service-card">
+          <!-- PLACEHOLDER HASTA QUE SUBAS FOTOS REALES -->
+          <img src="assets/gallery_wedding.png" alt="Bodas">
+          <div class="service-overlay">
+            <h3 class="service-title">Bodas de Autor</h3>
+            <p class="service-desc">Diseñamos bodas que reflejan su historia de amor, con elegancia atemporal y ejecución impecable.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <!-- PLACEHOLDER HASTA QUE SUBAS FOTOS REALES -->
+          <img src="assets/gallery_quincea.png" alt="Quinceaños">
+          <div class="service-overlay">
+            <h3 class="service-title">Quinceaños</h3>
+            <p class="service-desc">Fiestas inolvidables llenas de color, magia y detalles que sorprenderán a todos tus invitados.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <!-- PLACEHOLDER HASTA QUE SUBAS FOTOS REALES -->
+          <img src="assets/gallery_corporate.png" alt="Corporativos">
+          <div class="service-overlay">
+            <h3 class="service-title">Corporativos</h3>
+            <p class="service-desc">Galas y eventos empresariales que proyectan profesionalismo y dejan una marca duradera.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       EL PROCESO (NEW)
+       ========================================================= -->
+  <section class="section">
+    <div class="container" style="max-width: 900px;">
+      <div class="reveal" style="text-align: center; margin-bottom: 2rem;">
+        <h2 class="title-lg">Cómo Trabajamos</h2>
+        <p class="text-editorial">Simple, claro y enfocado en ti.</p>
+      </div>
+      <div class="process-wrapper">
+        <div class="process-step reveal">
+          <div class="process-content">
+            <h3 class="process-title">Primer Contacto</h3>
+            <p class="text-body">Nos escribes por WhatsApp o llamada. Sin formularios complicados, sin esperas. Conversamos sobre tu visión y fecha.</p>
+          </div>
+          <div class="step-number">01</div>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-content">
+            <h3 class="process-title">Diseño y Presupuesto</h3>
+            <p class="text-body">Creamos una propuesta personalizada adaptada a tu estilo y presupuesto, cuidando cada aspecto decorativo.</p>
+          </div>
+          <div class="step-number">02</div>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-content">
+            <h3 class="process-title">Planificación</h3>
+            <p class="text-body">Coordinamos proveedores, tiempos y montaje. Tú no tienes que preocuparte por nada de la logística.</p>
+          </div>
+          <div class="step-number">03</div>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-content">
+            <h3 class="process-title">¡Tu Evento!</h3>
+            <p class="text-body">Tú disfrutas, ríes y bailas. Nosotros nos encargamos de que todo fluya perfecto ese gran día.</p>
+          </div>
+          <div class="step-number">04</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PORTAL DE CLIENTES (NEW - INSPIRADO EN EXPERTS DDT)
+       ========================================================= -->
+  <section id="portal" class="portal-promo">
+    <div class="portal-grid">
+      <div class="reveal">
+        <p class="text-editorial" style="color: var(--mustard); margin-bottom: 1rem;">Exclusivo para nuestros clientes</p>
+        <h2 class="title-lg" style="color: var(--cream); margin-bottom: 2rem;">Tu Evento,<br>Inmortalizado.</h2>
+        <p class="text-body" style="color: rgba(240,236,225,0.8); max-width: 400px;">
+          Descubre el nuevo <strong>Portal Mami Events</strong>. Una experiencia premium para revivir y descargar todas las fotografías de tu evento en alta resolución, sin links complicados.
+        </p>
+        
+        <div class="portal-features">
+          <div class="feature-item">
+            <h4>Acceso Privado</h4>
+            <p>Ingresa con tu código PIN único para mantener tus recuerdos seguros.</p>
+          </div>
+          <div class="feature-item">
+            <h4>Descarga Directa</h4>
+            <p>Guarda fotos individuales o descarga el álbum completo en formato ZIP.</p>
+          </div>
+          <div class="feature-item">
+            <h4>Alta Calidad</h4>
+            <p>Disfruta de tus fotos en máxima resolución, optimizadas para impresión.</p>
+          </div>
+          <div class="feature-item">
+            <h4>Catálogo Público</h4>
+            <p>Explora libremente nuestro portafolio de trabajos anteriores.</p>
+          </div>
+        </div>
+        
+        <a href="#galeria" class="btn-editorial" style="border-color: var(--mustard); color: var(--mustard);">Ver Portafolio ↓</a>
+      </div>
+      
+      <div class="reveal" style="transition-delay: 0.2s;">
+        <!-- Laptop Mockup (CSS Puro) -->
+        <div class="mockup-laptop">
+          <div class="mockup-screen">
+            <!-- PLACEHOLDER HASTA QUE SUBAS FOTOS REALES -->
+            <img src="assets/gallery_birthday.png" alt="Vista del Portal Mami Events">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PORTAFOLIO (GALERÍAS)
+       ========================================================= -->
+  <section id="galeria" class="section bg-forest" style="padding-top: 4rem;">
+    <div class="container">
+      <div class="albums-header reveal">
+        <div>
+          <h2 class="title-lg" style="color: var(--cream);">Portafolio Público</h2>
+        </div>
+        <p class="text-body" style="max-width: 300px; text-align: right; color: rgba(240,236,225,0.7);">
+          Selecciona un evento para ver la galería completa o ingresar tu PIN.
+        </p>
+      </div>
+      <div class="albums-grid reveal" id="albumsGridContainer" style="transition-delay: 0.2s;">
+        <p style="color: var(--mustard); font-family: var(--font-serif); font-style: italic;">Cargando elegancia...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TESTIMONIOS (NEW)
+       ========================================================= -->
+  <section class="section">
+    <div class="container">
+      <div class="reveal" style="text-align: center;">
+        <p class="text-editorial">Lo que dicen de nosotros</p>
+        <h2 class="title-lg">Reseñas</h2>
+      </div>
+      <div class="testimonials-grid reveal" style="transition-delay: 0.2s;">
+        <div class="testimonial-card">
+          <p class="quote-text">"La mejor decisión que tomamos para nuestra boda. Se encargaron de absolutamente todo y el resultado fue más hermoso de lo que imaginamos."</p>
+          <p class="quote-author">Andrea & Luis • Boda 2025</p>
+        </div>
+        <div class="testimonial-card">
+          <p class="quote-text">"El equipo de Mami Events transformó el quinceaños de mi hija en un cuento de hadas. Su calidez y organización son inigualables."</p>
+          <p class="quote-author">Familia Rodríguez • Quinceaños</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FAQ (NEW)
+       ========================================================= -->
+  <section class="section" style="background: rgba(240,236,225,0.5);">
+    <div class="container">
+      <div class="reveal" style="text-align: center;">
+        <h2 class="title-lg">Preguntas Frecuentes</h2>
+      </div>
+      <div class="faq-container reveal" style="transition-delay: 0.2s;">
+        <div class="faq-item">
+          <button class="faq-btn">
+            ¿Con cuánto tiempo de anticipación debo reservar? <i class="faq-icon">+</i>
+          </button>
+          <div class="faq-content">
+            <p class="text-body">Para bodas sugerimos un mínimo de 6 a 8 meses, y para otros eventos (cumpleaños, corporativos) entre 2 y 3 meses para garantizar disponibilidad y diseño perfecto.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn">
+            ¿Trabajan eventos fuera de la ciudad? <i class="faq-icon">+</i>
+          </button>
+          <div class="faq-content">
+            <p class="text-body">¡Sí! Nos encanta viajar y llevar nuestra magia a donde nos necesites. Solo coordinaremos los gastos logísticos de traslado.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn">
+            ¿Puedo contratar solo la decoración sin organización? <i class="faq-icon">+</i>
+          </button>
+          <div class="faq-content">
+            <p class="text-body">Claro que sí. Ofrecemos paquetes flexibles adaptados a tus necesidades. Podemos encargarnos de todo (Full Planning) o solo del diseño y ambientación.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CONTACTO / PROVEEDORES
+       ========================================================= -->
+  <section id="contacto" class="section">
+    <div class="container">
+      <div class="reveal" style="text-align: center; margin-bottom: 5rem;">
+        <p class="text-editorial">¿Quieres ser parte de la magia?</p>
+        <h2 class="title-lg">Únete al Equipo</h2>
+        <p class="text-body" style="max-width: 600px; margin: 1.5rem auto 0;">
+          Estamos en constante búsqueda de los mejores talentos (fotógrafos, floristas, músicos). ¡Postúlate!
+        </p>
+      </div>
+      <form id="supplierForm" class="form-section reveal" style="transition-delay: 0.2s;">
+        <div>
+          <div class="form-group">
+            <input type="text" id="supName" class="form-input" placeholder="Tu Nombre Completo *" required>
+          </div>
+          <div class="form-group">
+            <input type="text" id="supEmpresa" class="form-input" placeholder="Nombre de tu Empresa (Opcional)">
+          </div>
+          <div class="form-group">
+            <select id="supTipo" class="form-input" required style="background: transparent; -webkit-appearance: none;">
+              <option value="" disabled selected>¿Qué servicio ofreces? *</option>
+              <option value="fotografia">Fotografía / Video</option>
+              <option value="catering">Catering / Repostería</option>
+              <option value="mobiliario">Mobiliario / Toldos</option>
+              <option value="florista">Diseño Floral</option>
+              <option value="musica">Música / DJ</option>
+              <option value="iluminacion">Iluminación / Efectos</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <div class="form-group">
+            <input type="tel" id="supTel" class="form-input" placeholder="Teléfono / WhatsApp *" required>
+          </div>
+          <div class="form-group">
+            <input type="url" id="supPortafolio" class="form-input" placeholder="Enlace a tu Portafolio o Instagram">
+          </div>
+          <div class="form-group">
+            <textarea id="supMensaje" class="form-input" placeholder="Cuéntanos un poco sobre tu trabajo..." required></textarea>
+          </div>
+          <button type="submit" class="btn-editorial" style="width: 100%;" id="supBtn">Enviar Postulación</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <a href="#" class="brand-logo" style="margin: 0 auto 3rem;">
+      <span class="mami">Mami</span>
+      <span class="events">ev<span class="flipped-e">e</span>nts</span>
+    </a>
+    <div class="footer-links">
+      <a href="https://wa.me/13854635880" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a href="tel:+13854635880">Llamada</a>
+      <a href="admin.html" target="_blank" rel="noopener noreferrer">Admin</a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="currentYear"></span> Mami Events. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODALS & OVERLAYS
+       ========================================================= -->
+  <!-- Lightbox Gallery Viewer -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <div class="lb-header">
+      <div class="lb-title-wrap">
+        <h3 class="lb-title" id="lbTitle">Evento</h3>
+        <span class="lb-meta" id="lbMeta">0 Fotos</span>
+      </div>
+      <button class="lb-close" id="lbClose">✕</button>
+    </div>
+    <div class="lb-content">
+      <div class="lb-grid" id="lbGrid"></div>
+    </div>
+    <div class="lb-actions-bottom">
+      <button class="btn-editorial btn-solid" id="downloadAllBtn">Descargar Álbum Completo (ZIP)</button>
+    </div>
+  </div>
+
+  <!-- Private PIN Modal -->
+  <div class="pin-modal" id="pinModal" role="dialog" aria-modal="true">
+    <div class="pin-box">
+      <p class="text-editorial">Álbum Privado</p>
+      <h3 class="title-md" style="margin-top: 1rem;">Ingresa el código</h3>
+      <input type="password" class="pin-input" id="pinInput" maxlength="4" pattern="\d{4}" placeholder="••••" autocomplete="off">
+      <p id="pinError" style="color: var(--terracotta); font-size: 0.85rem; display: none;">PIN incorrecto. Intenta nuevamente.</p>
+      <div style="display: flex; gap: 1rem; justify-content: center; margin-top: 2rem;">
+        <button class="btn-editorial" id="cancelPinBtn">Cancelar</button>
+        <button class="btn-editorial btn-solid" id="submitPinBtn">Ingresar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" style="position: fixed; bottom: 2rem; right: 2rem; background: var(--forest); color: var(--cream); padding: 1rem 2rem; font-family: var(--font-sans); font-size: 0.9rem; border-radius: 999px; transform: translateY(100px); opacity: 0; transition: all var(--transition-med); z-index: 10000; box-shadow: 0 10px 30px rgba(0,0,0,0.15);">
+    <span id="toastIcon" style="margin-right: 0.5rem;">✅</span>
+    <span id="toastMsg">Mensaje</span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // FAQ Accordion Logic
+    document.querySelectorAll('.faq-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>
